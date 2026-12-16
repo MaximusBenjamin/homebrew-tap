@@ -5,21 +5,21 @@
 class Tpom < Formula
   desc "A minimalist pomodoro timer for the terminal"
   homepage "https://github.com/MaximusBenjamin/terminal-pomodoro"
-  version "0.7.1"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/MaximusBenjamin/terminal-pomodoro/releases/download/v0.7.1/tpom_0.7.1_darwin_amd64.tar.gz"
-      sha256 "d53f41b2c59dd7c78419c129e3ebe0d9100095e0eb432fc5afa7e5010038fbcb"
+      url "https://github.com/MaximusBenjamin/terminal-pomodoro/releases/download/v0.8.0/tpom_0.8.0_darwin_amd64.tar.gz"
+      sha256 "b64f30b5a0a34e43acb471af4b816ea0980d9167d9e4b15cc163e6f6331dacc2"
 
       define_method(:install) do
         bin.install "tpom"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/MaximusBenjamin/terminal-pomodoro/releases/download/v0.7.1/tpom_0.7.1_darwin_arm64.tar.gz"
-      sha256 "f0e08505e3d0f59a0060b5263042697b1e3058e8c7f9255d3a249b2ea478f101"
+      url "https://github.com/MaximusBenjamin/terminal-pomodoro/releases/download/v0.8.0/tpom_0.8.0_darwin_arm64.tar.gz"
+      sha256 "46dda4a13146ab2a086bbf84ded5afa821c20656e2dcc487dba0055752dbc43e"
 
       define_method(:install) do
         bin.install "tpom"
@@ -29,15 +29,15 @@ class Tpom < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MaximusBenjamin/terminal-pomodoro/releases/download/v0.7.1/tpom_0.7.1_linux_amd64.tar.gz"
-      sha256 "83a55a59bdd4d10438e1ae97d8b9b9b64b6e17e7fa2ff7f0184c9c0f41ae554d"
+      url "https://github.com/MaximusBenjamin/terminal-pomodoro/releases/download/v0.8.0/tpom_0.8.0_linux_amd64.tar.gz"
+      sha256 "0c8bff69e233e0b8b5248960178aec3fdf313d0a1cf3bfcc64b3b69355e726e5"
       define_method(:install) do
         bin.install "tpom"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MaximusBenjamin/terminal-pomodoro/releases/download/v0.7.1/tpom_0.7.1_linux_arm64.tar.gz"
-      sha256 "c08585bd1ed94f304bb96728f77a151ff20bba5e419a687e002f4313b88a4a21"
+      url "https://github.com/MaximusBenjamin/terminal-pomodoro/releases/download/v0.8.0/tpom_0.8.0_linux_arm64.tar.gz"
+      sha256 "53d8e26ed4e917d888619d9ed90587012e9580b6d0c237a07f78809b33d40ce4"
       define_method(:install) do
         bin.install "tpom"
       end
